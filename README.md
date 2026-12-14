@@ -102,6 +102,8 @@ flowchart TD
 ## 🛠️ Specialized Tooling
 
 ### AST-Level Architecture Graph Auditor (Python)
+👉 **Source Code:** [aisprtm/fullstack-arch-auditor](https://github.com/aisprtm/fullstack-arch-auditor)
+
 To maintain structural compliance across 100+ backend Go packages and React routes, I engineered a custom AST dependency parser and blueprint visualizer:
 * Statically traces frontend API clients (`api/*.ts`) down to Go HTTP Handlers, business logic services, transactional repositories, and GORM database models.
 * Automatically exports Single-Source-of-Truth (SSOT) architecture dossiers for auditability, dependency cycle detection, and structured LLM tool-calling contexts.
