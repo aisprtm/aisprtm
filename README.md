@@ -1,10 +1,12 @@
 # Haris Pratama — Systems & Backend Engineer
+**Ahmad Haris Al-Umam** *(Professional alias: Haris Pratama)*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-haris--pratama--dev-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/haris-pratama-dev/)
 [![Walkthrough](https://img.shields.io/badge/YouTube-5--Min%20Architecture%20Demo-FF0000?style=flat&logo=youtube)](https://youtu.be/iMKNz35sLt8)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-waqix.vercel.app-10B981?style=flat)](https://waqix.vercel.app)
 [![Location](https://img.shields.io/badge/Location-Pekanbaru%2C%20Indonesia%20(UTC%2B7)-gray?style=flat)]()
 
-Backend & Systems Engineer specializing in **high-integrity distributed architectures**, **modular monoliths in Go**, and **deterministic transactional pipelines**. 
+Backend & Systems Engineer specializing in **high-integrity distributed architectures**, **modular monoliths in Go**, and **deterministic transactional pipelines**.
 
 I engineer mission-critical systems designed around zero data corruption, strict concurrency guarantees, and scalable relational database boundaries.
 
@@ -17,6 +19,7 @@ A production-grade Healthcare ERP, Hospital Information System (SIMRS), and Case
 * **Architecture Paradigm:** Clean Architecture Modular Monolith
 * **Core Stack:** Go (Golang), PostgreSQL, Redis, RabbitMQ, TypeScript, React
 * **System Footprint:** 46 relational domain schemas, 100+ service/repo boundaries, and 62 audited end-to-end API transaction chains.
+* **Reference Implementation & Infrastructure Code:** 👉 [aisprtm/aishealth-core-architecture](https://github.com/aisprtm/aishealth-core-architecture)
 
 ```mermaid
 flowchart TD
